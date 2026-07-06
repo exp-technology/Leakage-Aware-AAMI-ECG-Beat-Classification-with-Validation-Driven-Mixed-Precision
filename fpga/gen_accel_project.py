@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # ============================================================
-# gen_accel_project.py  (Tahap 2, step 1)
+# gen_accel_project.py  (Phase 2, step 1)
 #
 # Converts one candidate with the VivadoAccelerator backend + custom kv260 board
 # (adds the AXI-Stream wrapper myproject_axi + DMA block design + PYNQ driver),

@@ -71,7 +71,7 @@ Recommended for KV260: **c6_c6_d4 @ rf25** (comfortable fit + best val F1), or r
 if minimum latency/energy is required and 92 % LUT is acceptable. Test macro-F1
 of c6_c6_d4 = 0.567.
 
-## Tahap 2 (KV260 bitstream) — infrastructure built, deferred
+## Phase 2 (KV260 bitstream) — infrastructure built, deferred
 hls4ml has no KV260 board, so a custom one was added (supported_boards.json +
 `templates/vivado_accelerator/kv260`) with driver scripts `gen_accel_project.py`
 + `run_bitstream.bat`. Verified working: HLS synth + AXI IP export, block design

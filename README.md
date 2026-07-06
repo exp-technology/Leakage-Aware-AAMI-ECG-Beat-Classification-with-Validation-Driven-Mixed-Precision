@@ -52,7 +52,7 @@ fpga/                               # hardware stage (this work)
 | `train_float_baseline.py` | non-quantized float baseline |
 | `impl_power.tcl` + `step5_power.py` | Vivado implementation → power → energy |
 | `make_paper_tables.py` | assemble paper tables |
-| `gen_accel_project.py` + `run_bitstream.bat` | KV260 VivadoAccelerator bitstream flow (Tahap 2) |
+| `gen_accel_project.py` + `run_bitstream.bat` | KV260 VivadoAccelerator bitstream flow (Phase 2) |
 
 ## Environment
 
@@ -75,4 +75,4 @@ license, and the paper PDF are intentionally excluded. The preprocessed
 
 Software + hardware stages (synthesis, implementation, power, verification) are
 **complete on KV260**. On-board bitstream deployment + end-to-end latency
-(Tahap 2) is set up and de-risked but **deferred pending physical board access**.
+(Phase 2) is set up and de-risked but **deferred pending physical board access**.

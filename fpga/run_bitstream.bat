@@ -1,6 +1,6 @@
 @echo off
 REM ============================================================
-REM run_bitstream.bat  (Tahap 2: KV260 bitstream)
+REM run_bitstream.bat  (Phase 2: KV260 bitstream)
 REM
 REM 1) generate the VivadoAccelerator project (AXI wrapper + design.tcl)
 REM 2) HLS synth + export IP  via vitis-run   (2026.1 has no vivado_hls)
@@ -23,7 +23,7 @@ set "ECG_ACCEL_OUT=C:\kv\accel"
 set "PRJ=C:\kv\accel"
 set "LOG=%USERPROFILE%\hls_ecg_projects\bitstream.log"
 
-echo ===== Tahap 2 KV260 bitstream: %MODEL% rf%RF% ===== > "%LOG%"
+echo ===== Phase 2 KV260 bitstream: %MODEL% rf%RF% ===== > "%LOG%"
 echo start %DATE% %TIME% >> "%LOG%"
 
 echo [1/3] generating accelerator project ... >> "%LOG%"

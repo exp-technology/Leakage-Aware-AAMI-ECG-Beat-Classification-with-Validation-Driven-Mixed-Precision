@@ -11,7 +11,7 @@
 # (optional) power metrics into a single CSV.
 #
 # Three stages, controlled by --stage:
-#   0  convert + compile + numeric validation vs 1QKeras   (NO Vivado needed)
+#   0  convert + compile + numeric validation vs QKeras   (NO Vivado needed)
 #   1  + C-synthesis (csynth)  -> latency / LUT / FF / BRAM / DSP estimates  (needs Vitis/Vivado HLS)
 #   2  + Vivado logic synth + bitstream + PYNQ driver for the board          (needs full Vivado)
 #
@@ -47,7 +47,7 @@ OUT_ROOT    = os.environ.get("ECG_HLS_OUT",
 RESULTS_CSV = os.path.join(REPO_ROOT, "fpga", "hardware_results.csv")
 
 # Where the preprocessed test arrays live (produced by the Colab notebook).
-# Used ONLY for the Tahap-0 numeric check; stages 1-2 do not need it.
+# Used ONLY for the stage-0 numeric check; stages 1-2 do not need it.
 # Point this at a folder containing X_test.npy / y_test.npy / class_names.npy.
 DATA_DIR = os.environ.get("ECG_DATA_DIR",
                           os.path.join(REPO_ROOT, "data", "processed_rr_channels"))
