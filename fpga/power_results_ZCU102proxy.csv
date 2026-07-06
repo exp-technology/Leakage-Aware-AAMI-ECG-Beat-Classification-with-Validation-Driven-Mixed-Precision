@@ -1,0 +1,5 @@
+model,reuse,part,latency_core_us,total_power_W,dynamic_power_W,static_power_W,energy_per_inf_uJ,wns_ns,status
+qkeras_c6_c6_d4_o8_a6,25,xczu7ev-ffvc1156-2-e,50.59,1.224,0.629,0.595,31.8211,,ok
+qkeras_c4_c4_d4_o8_a6,1,xczu7ev-ffvc1156-2-e,16.92,1.032,0.438,0.594,7.411,,ok
+qkeras_c6_c6_d4_o8_a6,1,xczu7ev-ffvc1156-2-e,18.215,1.057,0.462,0.594,8.4153,,ok
+qkeras_c8_c4_d6_o8_a4,25,xczu7ev-ffvc1156-2-e,50.59,1.008,0.414,0.594,20.9443,,ok

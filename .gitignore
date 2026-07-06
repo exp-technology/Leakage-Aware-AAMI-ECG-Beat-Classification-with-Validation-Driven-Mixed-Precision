@@ -1,0 +1,50 @@
+# ============================================================
+# .gitignore — AAMI-Pareto-ECG-FPGA
+# ============================================================
+
+# --- Sensitive: licenses / credentials (NEVER commit) ---
+Xilinx.lic
+*.lic
+*.jou
+*.log
+
+# --- Paper PDF / knowledge (kept out of the public repo for now) ---
+*.pdf
+
+# --- Heavy datasets & archives (public MIT-BIH / regenerable) ---
+data/
+*.zip
+*.npy
+*.npz
+
+# --- FPGA build artifacts (regenerable; large) ---
+fpga/hls_projects/
+fpga/hls_projects.zip
+hls_ecg_projects/
+*_kv260accel/
+*_vivado_accelerator/
+vivado*.log
+vivado*.jou
+*.str
+.Xil/
+.Xilinx/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+env/
+
+# --- Editor / OS / tooling ---
+.vscode/
+.claude/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Keep these results explicitly (small research outputs) ---
+!fpga/*.csv
+!fpga/figs/*.png
+!fpga/float_baseline.h5

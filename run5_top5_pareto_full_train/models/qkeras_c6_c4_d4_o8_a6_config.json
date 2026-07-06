@@ -1,0 +1,11 @@
+{
+  "name": "qkeras_c6_c4_d4_o8_a6",
+  "conv1_bits": 6,
+  "conv2_bits": 4,
+  "dense_bits": 4,
+  "output_bits": 8,
+  "act_bits": 6,
+  "weight_integer_bits": 1,
+  "bias_integer_bits": 1,
+  "act_integer_bits": 2
+}

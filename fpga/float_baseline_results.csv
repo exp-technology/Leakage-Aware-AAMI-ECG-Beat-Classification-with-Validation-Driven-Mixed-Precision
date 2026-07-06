@@ -1,0 +1,2 @@
+model,params,val_macro_f1,val_acc,test_macro_f1,test_acc,test_balanced_acc,test_weighted_f1,test_f1_N,test_f1_S,test_f1_V,test_f1_F
+float_baseline,4196,0.6241,0.9365,0.5983,0.8931,0.6451,0.9159,0.9431,0.6098,0.8389,0.0015
